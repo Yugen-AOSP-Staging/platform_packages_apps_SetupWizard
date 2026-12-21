@@ -288,37 +288,37 @@
     </WizardAction>
     <WizardAction
         id="oem_post_setup"
-        wizard:uri="intent:#Intent;package=org.lineageos.setupwizard;action=org.lineageos.setupwizard.LINEAGE_RESTORE_BACKUP;end">
+        wizard:uri="intent:#Intent;package=com.yugen.setupwizard;action=com.yugen.setupwizard.YUGEN_RESTORE_BACKUP;end">
         <result wizard:action="device_specific" />
     </WizardAction>
     <WizardAction
         id="device_specific"
-        wizard:uri="intent:#Intent;package=org.lineageos.setupwizard;action=org.lineageos.setupwizard.DEVICE_SPECIFIC;end">
+        wizard:uri="intent:#Intent;package=com.yugen.setupwizard;action=com.yugen.setupwizard.DEVICE_SPECIFIC;end">
         <result wizard:action="recovery_update" />
     </WizardAction>
     <WizardAction
         id="recovery_update"
-        wizard:uri="intent:#Intent;package=org.lineageos.setupwizard;action=org.lineageos.setupwizard.LINEAGE_RECOVERY_UPDATE;end">
-        <result wizard:action="lineage_settings" />
+        wizard:uri="intent:#Intent;package=com.yugen.setupwizard;action=com.yugen.setupwizard.YUGEN_RECOVERY_UPDATE;end">
+        <result wizard:action="yugen_settings" />
     </WizardAction>
     <WizardAction
-        id="lineage_settings"
-        wizard:uri="intent:#Intent;package=org.lineageos.setupwizard;action=org.lineageos.setupwizard.LINEAGE_SETTINGS;end">
+        id="yugen_settings"
+        wizard:uri="intent:#Intent;package=com.yugen.setupwizard;action=com.yugen.setupwizard.YUGEN_SETTINGS;end">
         <result wizard:action="theme_settings" />
     </WizardAction>
     <WizardAction
         id="theme_settings"
-        wizard:uri="intent:#Intent;package=org.lineageos.setupwizard;action=org.lineageos.setupwizard.THEME_SETTINGS;end">
+        wizard:uri="intent:#Intent;package=com.yugen.setupwizard;action=com.yugen.setupwizard.THEME_SETTINGS;end">
         <result wizard:action="navigation_settings" />
     </WizardAction>
     <WizardAction
         id="navigation_settings"
-        wizard:uri="intent:#Intent;package=org.lineageos.setupwizard;action=org.lineageos.setupwizard.NAVIGATION_SETTINGS;end">
+        wizard:uri="intent:#Intent;package=com.yugen.setupwizard;action=com.yugen.setupwizard.NAVIGATION_SETTINGS;end">
         <result wizard:action="finish" />
     </WizardAction>
     <WizardAction
         id="finish"
-        wizard:uri="intent:#Intent;package=org.lineageos.setupwizard;action=org.lineageos.setupwizard.LINEAGE_SETUP_COMPLETE;end">
+        wizard:uri="intent:#Intent;package=com.yugen.setupwizard;action=com.yugen.setupwizard.YUGEN_SETUP_COMPLETE;end">
         <result wizard:action="exit" />
     </WizardAction>
     <WizardAction

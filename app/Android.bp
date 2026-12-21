@@ -4,7 +4,7 @@
 //
 
 android_app {
-    name: "LineageSetupWizard",
+    name: "YugenSetupWizard",
 
     srcs: ["src/main/java/**/*.kt"],
     resource_dirs: ["src/main/res"],
@@ -12,13 +12,14 @@ android_app {
 
     certificate: "platform",
     privileged: true,
-    privapp_allowlist: "org.lineageos.setupwizard.xml",
+    privapp_allowlist: "com.yugen.setupwizard.xml",
     system_ext_specific: true,
     platform_apis: true,
 
     overrides: ["Provision"],
 
     optimize: {
+        optimize: true,
         proguard_flags_files: ["proguard.flags"],
     },
 
@@ -31,7 +32,6 @@ android_app {
         "setupdesign-lottie-animation-view",
         "SystemUISharedLib",
         "zxing-core",
-        "org.lineageos.platform.internal",
     ],
 
     libs: ["telephony-common"],

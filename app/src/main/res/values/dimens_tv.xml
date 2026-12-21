@@ -7,7 +7,7 @@
     <dimen name="tv_overscan_horizontal">48dp</dimen>
     <dimen name="tv_overscan_vertical">27dp</dimen>
 
-    <dimen name="tv_welcome_logo_height">72dp</dimen>
+    <dimen name="tv_welcome_logo_height">120dp</dimen>
     <dimen name="tv_welcome_title_margin_top">24dp</dimen>
     <dimen name="tv_welcome_title_text_size">32sp</dimen>
 

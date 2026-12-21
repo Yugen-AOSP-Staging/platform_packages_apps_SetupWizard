@@ -30,7 +30,8 @@
     <dimen name="welcome_start_button_icon_padding">12dp</dimen>
     <dimen name="welcome_accessibility_icon_size">32dp</dimen>
 
-    <dimen name="welcome_wide_logo_height">72dp</dimen>
+    <dimen name="welcome_logo_height">160dp</dimen>
+    <dimen name="welcome_wide_logo_height">120dp</dimen>
     <dimen name="welcome_wide_start_button_min_width">199dp</dimen>
     <dimen name="welcome_wide_row_padding_vertical">24dp</dimen>
 

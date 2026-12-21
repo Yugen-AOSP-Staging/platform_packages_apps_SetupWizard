@@ -10,7 +10,7 @@
     android:layout_height="match_parent"
     android:clipChildren="false">
 
-    <org.lineageos.setupwizard.widget.RevealHoleView
+    <com.yugen.setupwizard.widget.RevealHoleView
         android:id="@+id/background"
         android:layout_width="match_parent"
         android:layout_height="match_parent" />
@@ -32,7 +32,8 @@
             android:gravity="center"
             android:padding="@dimen/content_margin_left"
             android:scaleType="fitCenter"
-            android:src="@drawable/logo" />
+            android:src="@drawable/logo"
+            android:tint="@color/yugen_accent" />
 
         <LinearLayout
             android:id="@+id/swipe_hint"
