@@ -43,6 +43,12 @@
     <WizardAction
         id="theme_settings"
         wizard:uri="intent:#Intent;action=com.yugen.setupwizard.THEME_SETTINGS;end">
+        <result wizard:action="panel_settings" />
+    </WizardAction>
+
+    <WizardAction
+        id="panel_settings"
+        wizard:uri="intent:#Intent;action=com.yugen.setupwizard.PANEL_SETTINGS;end">
         <result wizard:action="navigation_settings" />
     </WizardAction>
 

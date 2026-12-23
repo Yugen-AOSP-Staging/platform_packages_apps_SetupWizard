@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 YugenProject
+     SPDX-License-Identifier: Apache-2.0
+-->
+<com.google.android.setupdesign.GlifLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/setup_wizard_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        style="@style/SudContentFrame"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/base_margin_top"
+        android:orientation="vertical">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/preview_margin_top"
+            android:background="@drawable/setup_item_card_background"
+            android:paddingStart="@dimen/preview_card_padding"
+            android:paddingTop="@dimen/preview_card_padding"
+            android:paddingEnd="@dimen/preview_card_padding">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:adjustViewBounds="true"
+                android:contentDescription="@string/panel_preview"
+                android:maxHeight="@dimen/preview_max_height"
+                android:scaleType="fitCenter"
+                android:src="@drawable/theme_preview_qs" />
+
+        </FrameLayout>
+
+        <com.google.android.setupdesign.view.RichTextView
+            style="?attr/sudItemTitleStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/section_label_margin_top"
+            android:text="@string/panel_layout" />
+
+        <com.google.android.material.button.MaterialButtonToggleGroup
+            android:id="@+id/panel_mode_group"
+            style="@style/Widget.Material3Expressive.MaterialButtonGroup.Connected"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/control_card_margin_top"
+            app:checkedButton="@+id/mode_separate"
+            app:selectionRequired="true"
+            app:singleSelection="true">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/mode_combined"
+                style="@style/Widget.Material3Expressive.Button.TonalButton"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/connected_button_height"
+                android:layout_weight="1"
+                android:text="@string/combined_panels" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/mode_separate"
+                style="@style/Widget.Material3Expressive.Button.TonalButton"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/connected_button_height"
+                android:layout_weight="1"
+                android:text="@string/separate_panels" />
+
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+
+        <com.google.android.setupdesign.view.RichTextView
+            style="?attr/sudItemTitleStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/section_label_margin_top"
+            android:text="@string/panel_style" />
+
+        <com.google.android.material.button.MaterialButtonToggleGroup
+            android:id="@+id/panel_style_group"
+            style="@style/Widget.Material3Expressive.MaterialButtonGroup.Connected"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/control_card_margin_top"
+            app:checkedButton="@+id/style_modular"
+            app:selectionRequired="true"
+            app:singleSelection="true">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/style_aosp"
+                style="@style/Widget.Material3Expressive.Button.TonalButton"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/connected_button_height"
+                android:layout_weight="1"
+                android:text="@string/aosp_panel" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/style_modular"
+                style="@style/Widget.Material3Expressive.Button.TonalButton"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/connected_button_height"
+                android:layout_weight="1"
+                android:text="@string/modular_panel" />
+
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+    </LinearLayout>
+</com.google.android.setupdesign.GlifLayout>

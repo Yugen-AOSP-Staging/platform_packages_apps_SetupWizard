@@ -63,4 +63,5 @@
     <dimen name="control_card_margin_top">8dp</dimen>
     <dimen name="control_card_padding_horizontal">24dp</dimen>
     <dimen name="control_card_padding_vertical">20dp</dimen>
+    <dimen name="section_label_margin_top">20dp</dimen>
 </resources>

@@ -110,6 +110,15 @@
     <string name="light">Light</string>
     <string name="pure_black_theme">Use pure black background</string>
     <string name="theme_preview">Theme preview</string>
+    <string name="setup_panels">Panels</string>
+    <string name="panels_summary">Choose how notifications and Quick Settings are arranged</string>
+    <string name="panel_preview">Panel preview</string>
+    <string name="panel_layout">Panel layout</string>
+    <string name="combined_panels">Combined</string>
+    <string name="separate_panels">Separate</string>
+    <string name="panel_style">Quick Settings style</string>
+    <string name="aosp_panel">AOSP</string>
+    <string name="modular_panel">Modular</string>
 
     <!-- Finish Screen -->
     <string name="swipe_up_to_go_home">Swipe up to go home</string>
